@@ -1,1 +1,1 @@
-Welcome to the GarrysMod-KM_CMs_Addon Wiki!
+Welcome to the GarrysMod-KM_CMs_Addon wiki! Note that almost everything here assumes you have prior knowledge of Garry's Mod addons and whatever it is written about. If there's a page telling you how to script something, it will assume you already know the basics of scripting.
