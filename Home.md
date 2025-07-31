@@ -1,0 +1,1 @@
+Welcome to the GarrysMod-KM_CMs_Addon Wiki!
